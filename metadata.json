@@ -1,0 +1,6 @@
+{
+  "name": "Figura Repetida",
+  "description": "Plataforma premium para marketplace e troca de figurinhas repetidas de álbuns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
